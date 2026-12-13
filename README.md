@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="110" alt="Garry's Mod Cleaner icon">
+<img src="./docs/icon.png" width="110" alt="Garry's Mod Cleaner icon">
 
 # Garry's Mod Cleaner
 
@@ -15,7 +15,7 @@ Fast, safe, and fully customizable, written in Rust.
 
 <br>
 
-<img src="docs/screenshot-main.png" width="720" alt="Main window">
+<img src="./docs/screenshot-main.png" width="720" alt="Main window">
 
 </div>
 
@@ -75,7 +75,7 @@ Fast, safe, and fully customizable, written in Rust.
 ## 🎨 Customization
 
 <div align="center">
-<img src="docs/screenshot-settings.png" width="720" alt="Settings panel">
+<img src="./docs/screenshot-settings.png" width="720" alt="Settings panel">
 </div>
 
 <br>
