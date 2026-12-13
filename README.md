@@ -124,7 +124,7 @@ The cleaner deletes files, so safety comes first:
 
 ```powershell
 # Install Rust: https://rustup.rs
-git clone https://github.com/<your-name>/gmod-cleaner.git
+git clone https://github.com/dernetzwerker/gmodtracecleaner.git
 cd gmod-cleaner
 cargo build --release
 # → target\release\gmod_cleaner.exe
